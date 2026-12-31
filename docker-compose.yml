@@ -1,0 +1,7 @@
+services:
+  sub-web-modify:
+    image: ghcr.io/lk373391947/sub-web-modify:latest
+    container_name: sub-web-modify
+    restart: unless-stopped
+    ports:
+      - "808:80"
